@@ -24,7 +24,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Set Your API Key
-Get a free API key from [Google AI Studio](https://google.com "Google AI Studio API key") and set it in your environment:
+Get a free API key from [Google AI Studio](https://google.com) and set it in your environment:
 
 **Windows (CMD):**
 ```cmd
