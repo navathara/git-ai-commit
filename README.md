@@ -16,7 +16,7 @@ flowchart LR
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com
+git clone https://github.com/navathara/git-ai-commit.git
 cd git-ai-commit
 python -m venv venv
 venv\Scripts\activate  # On Mac/Linux: source venv/bin/activate
