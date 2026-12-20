@@ -6,10 +6,10 @@ A lightweight CLI tool that reads your staged `git diff` and uses Google's Gemin
 
 ```mermaid
 flowchart LR
-    A[git add .] --> B[commit.py]
-    B -->|Reads git diff --cached| C[Gemini 3.5 Flash-Lite]
-    C -->|Suggests commit message| D{Confirm Y/n}
-    D -->|Yes| E[git commit -m]
+    A["git add ."] --> B["commit.py"]
+    B -->|Reads git diff --cached| C["Gemini 3.5 Flash-Lite"]
+    C -->|Suggests commit message| D{"Confirm Y/n"}
+    D -->|Yes| E["git commit -m"]
 ```
 
 ## Quick Start
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Set Your API Key
-Get a free API key from [Google AI Studio](https://google.com) and set it in your environment:
+Get a free API key from [Google AI Studio](https://google.com "Google AI Studio API key") and set it in your environment:
 
 **Windows (CMD):**
 ```cmd
